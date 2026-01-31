@@ -1,0 +1,26 @@
+[0.038s] Invoking command in '/home/ni/chapt5/chapt5_ws/build/cpp_tf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt5/chapt5_ws/build/cpp_tf -- -j8 -l8
+[0.230s] [ 33%] Built target static_transform_pubilsher
+[0.244s] [ 66%] Built target point_transform_pubilsher
+[0.254s] [100%] Built target dynsatic_transform_pubilsher
+[0.727s] Invoked command in '/home/ni/chapt5/chapt5_ws/build/cpp_tf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt5/chapt5_ws/build/cpp_tf -- -j8 -l8
+[0.756s] Invoking command in '/home/ni/chapt5/chapt5_ws/build/cpp_tf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ni/chapt5/chapt5_ws/build/cpp_tf
+[0.782s] -- Install configuration: ""
+[0.782s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/lib/cpp_tf/static_transform_pubilsher
+[0.784s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/lib/cpp_tf/dynsatic_transform_pubilsher
+[0.785s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/lib/cpp_tf/point_transform_pubilsher
+[0.785s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/ament_index/resource_index/package_run_dependencies/cpp_tf
+[0.785s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/ament_index/resource_index/parent_prefix_path/cpp_tf
+[0.785s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/environment/ament_prefix_path.sh
+[0.785s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/environment/ament_prefix_path.dsv
+[0.785s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/environment/path.sh
+[0.785s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/environment/path.dsv
+[0.786s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/local_setup.bash
+[0.786s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/local_setup.sh
+[0.786s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/local_setup.zsh
+[0.786s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/local_setup.dsv
+[0.786s] -- Installing: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/package.dsv
+[0.786s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/ament_index/resource_index/packages/cpp_tf
+[0.787s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/cmake/cpp_tfConfig.cmake
+[0.787s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/cmake/cpp_tfConfig-version.cmake
+[0.787s] -- Up-to-date: /home/ni/chapt5/chapt5_ws/install/cpp_tf/share/cpp_tf/package.xml
+[0.791s] Invoked command in '/home/ni/chapt5/chapt5_ws/build/cpp_tf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ni/chapt5/chapt5_ws/build/cpp_tf

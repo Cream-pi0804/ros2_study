@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:16 (ament_target_depdedencies):
+  Unknown CMake command "ament_target_depdedencies".
+
+[0m

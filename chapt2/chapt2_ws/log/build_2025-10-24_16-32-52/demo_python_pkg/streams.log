@@ -1,0 +1,28 @@
+[0.943s] Invoking command in '/home/ni/chapt2/chapt2_ws/src/demo_python_pkg': PYTHONPATH=/home/ni/chapt2/chapt2_ws/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg build --build-base /home/ni/chapt2/chapt2_ws/build/demo_python_pkg/build install --record /home/ni/chapt2/chapt2_ws/build/demo_python_pkg/install.log --single-version-externally-managed install_data
+[1.240s] running egg_info
+[1.242s] writing ../../build/demo_python_pkg/demo_python_pkg.egg-info/PKG-INFO
+[1.242s] writing dependency_links to ../../build/demo_python_pkg/demo_python_pkg.egg-info/dependency_links.txt
+[1.243s] writing entry points to ../../build/demo_python_pkg/demo_python_pkg.egg-info/entry_points.txt
+[1.243s] writing requirements to ../../build/demo_python_pkg/demo_python_pkg.egg-info/requires.txt
+[1.243s] writing top-level names to ../../build/demo_python_pkg/demo_python_pkg.egg-info/top_level.txt
+[1.247s] reading manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[1.248s] adding license file 'LICENSE'
+[1.249s] writing manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[1.249s] running build
+[1.249s] running build_py
+[1.250s] copying demo_python_pkg/learn_thread.py -> /home/ni/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg
+[1.250s] running install
+[1.251s] running install_lib
+[1.252s] copying /home/ni/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg/learn_thread.py -> /home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg
+[1.252s] byte-compiling /home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg/learn_thread.py to learn_thread.cpython-310.pyc
+[1.253s] running install_data
+[1.253s] running install_egg_info
+[1.255s] removing '/home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[1.256s] Copying ../../build/demo_python_pkg/demo_python_pkg.egg-info to /home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg-0.0.0-py3.10.egg-info
+[1.258s] running install_scripts
+[1.288s] Installing learn_thread script to /home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[1.288s] Installing person_node script to /home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[1.288s] Installing python_node script to /home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[1.289s] Installing writer_node script to /home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[1.289s] writing list of installed files to '/home/ni/chapt2/chapt2_ws/build/demo_python_pkg/install.log'
+[1.337s] Invoked command in '/home/ni/chapt2/chapt2_ws/src/demo_python_pkg' returned '0': PYTHONPATH=/home/ni/chapt2/chapt2_ws/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg build --build-base /home/ni/chapt2/chapt2_ws/build/demo_python_pkg/build install --record /home/ni/chapt2/chapt2_ws/build/demo_python_pkg/install.log --single-version-externally-managed install_data

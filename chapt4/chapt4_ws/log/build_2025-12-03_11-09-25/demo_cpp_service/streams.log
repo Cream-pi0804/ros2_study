@@ -1,0 +1,12 @@
+[0.015s] Invoking command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.102s] [35m[1mConsolidate compiler generated dependencies of target turtle_control[0m
+[0.145s] [ 25%] [32mBuilding CXX object CMakeFiles/partol_client.dir/src/partol_client.cpp.o[0m
+[0.146s] [ 75%] Built target turtle_control
+[4.777s] [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:[m[K In member function ‘[01m[Krcl_interfaces::srv::SetParameters_Response_<std::allocator<void> >::SharedPtr PartolClient::call_set_parameters(rcl_interfaces::msg::Parameter&)[m[K’:
+[4.777s] [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:59:17:[m[K [01;31m[Kerror: [m[Kreturn-statement with no value, in function returning ‘[01m[Krcl_interfaces::srv::SetParameters_Response_<std::allocator<void> >::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<rcl_interfaces::srv::SetParameters_Response_<std::allocator<void> > >[m[K’} [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[4.778s]    59 |                 [01;31m[Kreturn[m[K;
+[4.778s]       |                 [01;31m[K^~~~~~[m[K
+[5.977s] gmake[2]: *** [CMakeFiles/partol_client.dir/build.make:76：CMakeFiles/partol_client.dir/src/partol_client.cpp.o] 错误 1
+[5.977s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/partol_client.dir/all] 错误 2
+[5.977s] gmake: *** [Makefile:146：all] 错误 2
+[5.981s] Invoked command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service' returned '2': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8

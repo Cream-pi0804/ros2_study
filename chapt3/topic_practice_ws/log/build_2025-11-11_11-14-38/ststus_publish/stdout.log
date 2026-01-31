@@ -1,0 +1,36 @@
+running egg_info
+creating ../../build/ststus_publish/ststus_publish.egg-info
+writing ../../build/ststus_publish/ststus_publish.egg-info/PKG-INFO
+writing dependency_links to ../../build/ststus_publish/ststus_publish.egg-info/dependency_links.txt
+writing entry points to ../../build/ststus_publish/ststus_publish.egg-info/entry_points.txt
+writing requirements to ../../build/ststus_publish/ststus_publish.egg-info/requires.txt
+writing top-level names to ../../build/ststus_publish/ststus_publish.egg-info/top_level.txt
+writing manifest file '../../build/ststus_publish/ststus_publish.egg-info/SOURCES.txt'
+reading manifest file '../../build/ststus_publish/ststus_publish.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/ststus_publish/ststus_publish.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build
+creating /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build/lib
+creating /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build/lib/ststus_publish
+copying ststus_publish/sys_ststus_pub.py -> /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build/lib/ststus_publish
+copying ststus_publish/__init__.py -> /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build/lib/ststus_publish
+running install
+running install_lib
+creating /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish
+copying /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build/lib/ststus_publish/sys_ststus_pub.py -> /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish
+copying /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build/lib/ststus_publish/__init__.py -> /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish
+byte-compiling /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish/sys_ststus_pub.py to sys_ststus_pub.cpython-310.pyc
+byte-compiling /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/ni/chapt3/topic_practice_ws/install/ststus_publish/share/ament_index
+creating /home/ni/chapt3/topic_practice_ws/install/ststus_publish/share/ament_index/resource_index
+creating /home/ni/chapt3/topic_practice_ws/install/ststus_publish/share/ament_index/resource_index/packages
+copying resource/ststus_publish -> /home/ni/chapt3/topic_practice_ws/install/ststus_publish/share/ament_index/resource_index/packages
+copying package.xml -> /home/ni/chapt3/topic_practice_ws/install/ststus_publish/share/ststus_publish
+running install_egg_info
+Copying ../../build/ststus_publish/ststus_publish.egg-info to /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish-0.0.0-py3.10.egg-info
+running install_scripts
+Installing sys_status_pub script to /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/ststus_publish
+writing list of installed files to '/home/ni/chapt3/topic_practice_ws/build/ststus_publish/install.log'

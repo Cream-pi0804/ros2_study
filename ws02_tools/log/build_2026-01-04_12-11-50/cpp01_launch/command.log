@@ -1,0 +1,4 @@
+Invoking command in '/home/ni/ws02_tools/build/cpp01_launch': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ni/ws02_tools/build/cpp01_launch -- -j8 -l8
+Invoked command in '/home/ni/ws02_tools/build/cpp01_launch' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ni/ws02_tools/build/cpp01_launch -- -j8 -l8
+Invoking command in '/home/ni/ws02_tools/build/cpp01_launch': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ni/ws02_tools/build/cpp01_launch
+Invoked command in '/home/ni/ws02_tools/build/cpp01_launch' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ni/ws02_tools/build/cpp01_launch

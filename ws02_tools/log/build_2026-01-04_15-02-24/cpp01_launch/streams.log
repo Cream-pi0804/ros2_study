@@ -1,0 +1,30 @@
+[0.041s] Invoking command in '/home/ni/ws02_tools/build/cpp01_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ni/ws02_tools/install/py01_launch:/opt/ros/humble /usr/bin/cmake --build /home/ni/ws02_tools/build/cpp01_launch -- -j8 -l8
+[0.643s] Invoked command in '/home/ni/ws02_tools/build/cpp01_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ni/ws02_tools/install/py01_launch:/opt/ros/humble /usr/bin/cmake --build /home/ni/ws02_tools/build/cpp01_launch -- -j8 -l8
+[0.661s] Invoking command in '/home/ni/ws02_tools/build/cpp01_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ni/ws02_tools/install/py01_launch:/opt/ros/humble /usr/bin/cmake --install /home/ni/ws02_tools/build/cpp01_launch
+[0.678s] -- Install configuration: ""
+[0.680s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch
+[0.680s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch/yaml
+[0.681s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch/yaml/yaml01_hello_launch.yaml
+[0.681s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch/py
+[0.681s] -- Installing: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch/py/py02_node_launch.py
+[0.681s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch/py/py01_hello_launch.py
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch/xml
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch/xml/xml01_hello_launch.xml
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/config
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/config/t3.yaml
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/ament_index/resource_index/package_run_dependencies/cpp01_launch
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/ament_index/resource_index/parent_prefix_path/cpp01_launch
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/environment/ament_prefix_path.sh
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/environment/ament_prefix_path.dsv
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/environment/path.sh
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/environment/path.dsv
+[0.682s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/local_setup.bash
+[0.685s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/local_setup.sh
+[0.685s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/local_setup.zsh
+[0.685s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/local_setup.dsv
+[0.685s] -- Installing: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/package.dsv
+[0.685s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/ament_index/resource_index/packages/cpp01_launch
+[0.686s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/cmake/cpp01_launchConfig.cmake
+[0.686s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/cmake/cpp01_launchConfig-version.cmake
+[0.687s] -- Up-to-date: /home/ni/ws02_tools/install/cpp01_launch/share/cpp01_launch/package.xml
+[0.687s] Invoked command in '/home/ni/ws02_tools/build/cpp01_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ni/ws02_tools/install/py01_launch:/opt/ros/humble /usr/bin/cmake --install /home/ni/ws02_tools/build/cpp01_launch

@@ -1,0 +1,26 @@
+[0.023s] Invoking command in '/home/ni/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt3/topic_ws/build/demo_cpp_topic -- -j8 -l8
+[0.089s] [35m[1mConsolidate compiler generated dependencies of target turtle_circle[0m
+[0.122s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_circle.dir/src/turtle_circle.cpp.o[0m
+[6.403s] [100%] [32m[1mLinking CXX executable turtle_circle[0m
+[6.750s] [100%] Built target turtle_circle
+[6.767s] Invoked command in '/home/ni/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt3/topic_ws/build/demo_cpp_topic -- -j8 -l8
+[6.786s] Invoking command in '/home/ni/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ni/chapt3/topic_ws/build/demo_cpp_topic
+[6.797s] -- Install configuration: ""
+[6.797s] -- Installing: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_circle
+[6.800s] -- Set runtime path of "/home/ni/chapt3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_circle" to ""
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/package_run_dependencies/demo_cpp_topic
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/parent_prefix_path/demo_cpp_topic
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.sh
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.dsv
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.sh
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.dsv
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.bash
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.sh
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.zsh
+[6.801s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.dsv
+[6.802s] -- Installing: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.dsv
+[6.802s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/packages/demo_cpp_topic
+[6.803s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig.cmake
+[6.803s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig-version.cmake
+[6.803s] -- Up-to-date: /home/ni/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.xml
+[6.805s] Invoked command in '/home/ni/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ni/chapt3/topic_ws/build/demo_cpp_topic

@@ -1,0 +1,20 @@
+[0.015s] Invoking command in '/home/ni/chapt3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ni/chapt3/topic_ws/install/demo_python_topic:/opt/ros/humble /usr/bin/cmake /home/ni/chapt3/topic_practice_ws/src/status_interfaces -DCMAKE_INSTALL_PREFIX=/home/ni/chapt3/topic_practice_ws/install/status_interfaces
+[0.030s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.190s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.218s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.222s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.229s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.243s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.260s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.276s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.286s] [31mCMake Error at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:93 (message):
+[0.286s]   rosidl_generate_interfaces() the passed file 'msg/SystemStatus' doesn't
+[0.286s]   exist relative to the CMAKE_CURRENT_SOURCE_DIR
+[0.286s]   '/home/ni/chapt3/topic_practice_ws/src/status_interfaces'
+[0.286s] Call Stack (most recent call first):
+[0.286s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.286s] 
+[0.286s] [0m
+[0.286s] -- Configuring incomplete, errors occurred!
+[0.286s] See also "/home/ni/chapt3/topic_practice_ws/build/status_interfaces/CMakeFiles/CMakeOutput.log".
+[0.293s] Invoked command in '/home/ni/chapt3/topic_practice_ws/build/status_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ni/chapt3/topic_ws/install/demo_python_topic:/opt/ros/humble /usr/bin/cmake /home/ni/chapt3/topic_practice_ws/src/status_interfaces -DCMAKE_INSTALL_PREFIX=/home/ni/chapt3/topic_practice_ws/install/status_interfaces

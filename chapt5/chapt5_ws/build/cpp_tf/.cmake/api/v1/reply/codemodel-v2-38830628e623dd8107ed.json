@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-734f7686d79e4d013a64.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "cpp_tf",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "cpp_tf_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-cpp_tf_uninstall-094325cf570d3a3ac604.json",
+					"name" : "cpp_tf_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dynsatic_transform_pubilsher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dynsatic_transform_pubilsher-1462731f5c5728a6eeef.json",
+					"name" : "dynsatic_transform_pubilsher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "point_transform_pubilsher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-point_transform_pubilsher-c475b734f5e6b0857159.json",
+					"name" : "point_transform_pubilsher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "static_transform_pubilsher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-static_transform_pubilsher-f4de4e52aeaae3c00bbc.json",
+					"name" : "static_transform_pubilsher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "transform_listener::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-transform_listener-ccfe82d593b9d19cfb41.json",
+					"name" : "transform_listener",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-f33b7a65e9cb218969d3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ni/chapt5/chapt5_ws/build/cpp_tf",
+		"source" : "/home/ni/chapt5/chapt5_ws/src/cpp_tf"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

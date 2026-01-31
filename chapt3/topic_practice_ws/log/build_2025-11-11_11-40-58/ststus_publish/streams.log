@@ -1,0 +1,25 @@
+[0.972s] Invoking command in '/home/ni/chapt3/topic_practice_ws/src/ststus_publish': PYTHONPATH=/home/ni/chapt3/topic_practice_ws/build/ststus_publish/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ststus_publish build --build-base /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build install --record /home/ni/chapt3/topic_practice_ws/build/ststus_publish/install.log --single-version-externally-managed install_data
+[1.307s] running egg_info
+[1.307s] writing ../../build/ststus_publish/ststus_publish.egg-info/PKG-INFO
+[1.308s] writing dependency_links to ../../build/ststus_publish/ststus_publish.egg-info/dependency_links.txt
+[1.308s] writing entry points to ../../build/ststus_publish/ststus_publish.egg-info/entry_points.txt
+[1.308s] writing requirements to ../../build/ststus_publish/ststus_publish.egg-info/requires.txt
+[1.308s] writing top-level names to ../../build/ststus_publish/ststus_publish.egg-info/top_level.txt
+[1.311s] reading manifest file '../../build/ststus_publish/ststus_publish.egg-info/SOURCES.txt'
+[1.311s] adding license file 'LICENSE'
+[1.312s] writing manifest file '../../build/ststus_publish/ststus_publish.egg-info/SOURCES.txt'
+[1.312s] running build
+[1.312s] running build_py
+[1.312s] copying ststus_publish/sys_ststus_pub.py -> /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build/lib/ststus_publish
+[1.313s] running install
+[1.313s] running install_lib
+[1.314s] copying /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build/lib/ststus_publish/sys_ststus_pub.py -> /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish
+[1.315s] byte-compiling /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish/sys_ststus_pub.py to sys_ststus_pub.cpython-310.pyc
+[1.315s] running install_data
+[1.315s] running install_egg_info
+[1.318s] removing '/home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish-0.0.0-py3.10.egg-info' (and everything under it)
+[1.318s] Copying ../../build/ststus_publish/ststus_publish.egg-info to /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages/ststus_publish-0.0.0-py3.10.egg-info
+[1.319s] running install_scripts
+[1.345s] Installing sys_ststus_pub script to /home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/ststus_publish
+[1.345s] writing list of installed files to '/home/ni/chapt3/topic_practice_ws/build/ststus_publish/install.log'
+[1.403s] Invoked command in '/home/ni/chapt3/topic_practice_ws/src/ststus_publish' returned '0': PYTHONPATH=/home/ni/chapt3/topic_practice_ws/build/ststus_publish/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt3/topic_practice_ws/install/ststus_publish/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ststus_publish build --build-base /home/ni/chapt3/topic_practice_ws/build/ststus_publish/build install --record /home/ni/chapt3/topic_practice_ws/build/ststus_publish/install.log --single-version-externally-managed install_data

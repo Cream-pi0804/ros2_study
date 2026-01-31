@@ -1,0 +1,26 @@
+[0.013s] Invoking command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.099s] [35m[1mConsolidate compiler generated dependencies of target turtle_control[0m
+[0.131s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o[0m
+[11.544s] [100%] [32m[1mLinking CXX executable turtle_control[0m
+[12.239s] [100%] Built target turtle_control
+[12.256s] Invoked command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[12.259s] Invoking command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/ni/chapt4/chapt4_ws/build/demo_cpp_service
+[12.269s] -- Install configuration: ""
+[12.269s] -- Installing: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control
+[12.275s] -- Set runtime path of "/home/ni/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control" to ""
+[12.275s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service
+[12.275s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv
+[12.276s] -- Installing: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.dsv
+[12.276s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service
+[12.277s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake
+[12.277s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake
+[12.277s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.xml
+[12.280s] Invoked command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/ni/chapt4/chapt4_ws/build/demo_cpp_service

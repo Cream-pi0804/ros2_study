@@ -1,0 +1,5 @@
+[console_scripts]
+dynsatic_transform_pubilsher = py_tf.dynsatic_transform_pubilsher:main
+point_transform_pubilsher = py_tf.point_transform_pubilsher:main
+static_transform_pubilsher = py_tf.static_transform_pubilsher:main
+

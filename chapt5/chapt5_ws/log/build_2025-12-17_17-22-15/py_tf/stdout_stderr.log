@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/py_tf/py_tf.egg-info
+writing ../../build/py_tf/py_tf.egg-info/PKG-INFO
+writing dependency_links to ../../build/py_tf/py_tf.egg-info/dependency_links.txt
+writing entry points to ../../build/py_tf/py_tf.egg-info/entry_points.txt
+writing requirements to ../../build/py_tf/py_tf.egg-info/requires.txt
+writing top-level names to ../../build/py_tf/py_tf.egg-info/top_level.txt
+writing manifest file '../../build/py_tf/py_tf.egg-info/SOURCES.txt'
+reading manifest file '../../build/py_tf/py_tf.egg-info/SOURCES.txt'
+writing manifest file '../../build/py_tf/py_tf.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ni/chapt5/chapt5_ws/build/py_tf/build
+creating /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib
+creating /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf
+copying py_tf/__init__.py -> /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf
+copying py_tf/static_transform_pubilsher.py -> /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf
+running install
+running install_lib
+creating /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf
+copying /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf/__init__.py -> /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf
+copying /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf/static_transform_pubilsher.py -> /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf
+byte-compiling /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf/static_transform_pubilsher.py to static_transform_pubilsher.cpython-310.pyc
+running install_data
+creating /home/ni/chapt5/chapt5_ws/install/py_tf/share/ament_index
+creating /home/ni/chapt5/chapt5_ws/install/py_tf/share/ament_index/resource_index
+creating /home/ni/chapt5/chapt5_ws/install/py_tf/share/ament_index/resource_index/packages
+copying resource/py_tf -> /home/ni/chapt5/chapt5_ws/install/py_tf/share/ament_index/resource_index/packages
+copying package.xml -> /home/ni/chapt5/chapt5_ws/install/py_tf/share/py_tf
+running install_egg_info
+Copying ../../build/py_tf/py_tf.egg-info to /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf-0.0.0-py3.10.egg-info
+running install_scripts
+Installing static_transform_pubilsher script to /home/ni/chapt5/chapt5_ws/install/py_tf/lib/py_tf
+writing list of installed files to '/home/ni/chapt5/chapt5_ws/build/py_tf/install.log'

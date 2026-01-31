@@ -1,0 +1,23 @@
+[0.015s] Invoking command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.049s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.259s] -- Found chapt4_interfaces: 0.0.0 (/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[0.292s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.296s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.304s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.318s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.335s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.453s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.491s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.492s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.629s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.693s] -- Found turtlesim: 1.4.2 (/opt/ros/humble/share/turtlesim/cmake)
+[0.759s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_target_dependencies/cmake/ament_target_dependencies.cmake:42 (message):
+[0.760s]   ament_target_dependencies() the first argument must be a valid target name
+[0.760s] Call Stack (most recent call first):
+[0.760s]   CMakeLists.txt:17 (ament_target_dependencies)
+[0.760s] 
+[0.760s] [0m
+[0.760s] -- Configuring incomplete, errors occurred!
+[0.760s] See also "/home/ni/chapt4/chapt4_ws/build/demo_cpp_service/CMakeFiles/CMakeOutput.log".
+[0.776s] gmake: *** [Makefile:267：cmake_check_build_system] 错误 1
+[0.780s] Invoked command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service' returned '2': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8

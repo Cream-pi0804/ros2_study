@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./topic_practice_ws/build/status_interfaces/ament_cmake_python/status_interfaces"
+    ]
+}

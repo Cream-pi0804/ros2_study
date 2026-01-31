@@ -1,0 +1,3 @@
+[console_scripts]
+sys_ststus_pub = ststus_publish.sys_ststus_pub:main
+

@@ -1,0 +1,24 @@
+[0.996s] Invoking command in '/home/ni/chapt5/chapt5_ws/src/py_tf': PYTHONPATH=/home/ni/chapt5/chapt5_ws/build/py_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_tf build --build-base /home/ni/chapt5/chapt5_ws/build/py_tf/build install --record /home/ni/chapt5/chapt5_ws/build/py_tf/install.log --single-version-externally-managed install_data
+[1.324s] running egg_info
+[1.325s] writing ../../build/py_tf/py_tf.egg-info/PKG-INFO
+[1.326s] writing dependency_links to ../../build/py_tf/py_tf.egg-info/dependency_links.txt
+[1.326s] writing entry points to ../../build/py_tf/py_tf.egg-info/entry_points.txt
+[1.326s] writing requirements to ../../build/py_tf/py_tf.egg-info/requires.txt
+[1.326s] writing top-level names to ../../build/py_tf/py_tf.egg-info/top_level.txt
+[1.328s] reading manifest file '../../build/py_tf/py_tf.egg-info/SOURCES.txt'
+[1.330s] writing manifest file '../../build/py_tf/py_tf.egg-info/SOURCES.txt'
+[1.330s] running build
+[1.330s] running build_py
+[1.330s] copying py_tf/static_transform_pubilsher.py -> /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf
+[1.330s] running install
+[1.331s] running install_lib
+[1.332s] copying /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf/static_transform_pubilsher.py -> /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf
+[1.333s] byte-compiling /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf/static_transform_pubilsher.py to static_transform_pubilsher.cpython-310.pyc
+[1.334s] running install_data
+[1.334s] running install_egg_info
+[1.337s] removing '/home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf-0.0.0-py3.10.egg-info' (and everything under it)
+[1.337s] Copying ../../build/py_tf/py_tf.egg-info to /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf-0.0.0-py3.10.egg-info
+[1.338s] running install_scripts
+[1.367s] Installing static_transform_pubilsher script to /home/ni/chapt5/chapt5_ws/install/py_tf/lib/py_tf
+[1.368s] writing list of installed files to '/home/ni/chapt5/chapt5_ws/build/py_tf/install.log'
+[1.421s] Invoked command in '/home/ni/chapt5/chapt5_ws/src/py_tf' returned '0': PYTHONPATH=/home/ni/chapt5/chapt5_ws/build/py_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_tf build --build-base /home/ni/chapt5/chapt5_ws/build/py_tf/build install --record /home/ni/chapt5/chapt5_ws/build/py_tf/install.log --single-version-externally-managed install_data

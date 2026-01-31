@@ -1,0 +1,34 @@
+[1.001s] Invoking command in '/home/ni/chapt3/topic_ws/src/demo_python_topic': PYTHONPATH=/home/ni/chapt3/topic_ws/build/demo_python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_topic build --build-base /home/ni/chapt3/topic_ws/build/demo_python_topic/build install --record /home/ni/chapt3/topic_ws/build/demo_python_topic/install.log --single-version-externally-managed install_data
+[1.355s] running egg_info
+[1.356s] creating ../../build/demo_python_topic/demo_python_topic.egg-info
+[1.356s] writing ../../build/demo_python_topic/demo_python_topic.egg-info/PKG-INFO
+[1.357s] writing dependency_links to ../../build/demo_python_topic/demo_python_topic.egg-info/dependency_links.txt
+[1.357s] writing entry points to ../../build/demo_python_topic/demo_python_topic.egg-info/entry_points.txt
+[1.357s] writing requirements to ../../build/demo_python_topic/demo_python_topic.egg-info/requires.txt
+[1.357s] writing top-level names to ../../build/demo_python_topic/demo_python_topic.egg-info/top_level.txt
+[1.357s] writing manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'
+[1.363s] reading manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'
+[1.363s] adding license file 'LICENSE'
+[1.364s] writing manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'
+[1.364s] running build
+[1.364s] running build_py
+[1.365s] creating /home/ni/chapt3/topic_ws/build/demo_python_topic/build
+[1.365s] creating /home/ni/chapt3/topic_ws/build/demo_python_topic/build/lib
+[1.365s] creating /home/ni/chapt3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic
+[1.365s] copying demo_python_topic/__init__.py -> /home/ni/chapt3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic
+[1.365s] running install
+[1.366s] running install_lib
+[1.367s] creating /home/ni/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic
+[1.367s] copying /home/ni/chapt3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic/__init__.py -> /home/ni/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic
+[1.368s] byte-compiling /home/ni/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/__init__.py to __init__.cpython-310.pyc
+[1.368s] running install_data
+[1.368s] creating /home/ni/chapt3/topic_ws/install/demo_python_topic/share/ament_index
+[1.369s] creating /home/ni/chapt3/topic_ws/install/demo_python_topic/share/ament_index/resource_index
+[1.369s] creating /home/ni/chapt3/topic_ws/install/demo_python_topic/share/ament_index/resource_index/packages
+[1.369s] copying resource/demo_python_topic -> /home/ni/chapt3/topic_ws/install/demo_python_topic/share/ament_index/resource_index/packages
+[1.369s] copying package.xml -> /home/ni/chapt3/topic_ws/install/demo_python_topic/share/demo_python_topic
+[1.369s] running install_egg_info
+[1.372s] Copying ../../build/demo_python_topic/demo_python_topic.egg-info to /home/ni/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info
+[1.373s] running install_scripts
+[1.409s] writing list of installed files to '/home/ni/chapt3/topic_ws/build/demo_python_topic/install.log'
+[1.472s] Invoked command in '/home/ni/chapt3/topic_ws/src/demo_python_topic' returned '0': PYTHONPATH=/home/ni/chapt3/topic_ws/build/demo_python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_topic build --build-base /home/ni/chapt3/topic_ws/build/demo_python_topic/build install --record /home/ni/chapt3/topic_ws/build/demo_python_topic/install.log --single-version-externally-managed install_data

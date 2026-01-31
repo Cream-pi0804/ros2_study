@@ -1,0 +1,38 @@
+[0.830s] Invoking command in '/home/ni/chapt3/topic_practice_ws/src/status_publisher': AMENT_PREFIX_PATH=/home/ni/chapt3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ni/chapt3/topic_practice_ws/install/status_interfaces LD_LIBRARY_PATH=/home/ni/chapt3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ni/chapt3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/ni/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /home/ni/chapt3/topic_practice_ws/build/status_publisher/build install --record /home/ni/chapt3/topic_practice_ws/build/status_publisher/install.log --single-version-externally-managed install_data
+[1.139s] running egg_info
+[1.139s] creating ../../build/status_publisher/status_publisher.egg-info
+[1.140s] writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[1.140s] writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[1.140s] writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[1.140s] writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt
+[1.140s] writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt
+[1.141s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[1.143s] reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[1.143s] adding license file 'LICENSE'
+[1.144s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[1.144s] running build
+[1.144s] running build_py
+[1.144s] creating /home/ni/chapt3/topic_practice_ws/build/status_publisher/build
+[1.144s] creating /home/ni/chapt3/topic_practice_ws/build/status_publisher/build/lib
+[1.144s] creating /home/ni/chapt3/topic_practice_ws/build/status_publisher/build/lib/status_publisher
+[1.145s] copying status_publisher/__init__.py -> /home/ni/chapt3/topic_practice_ws/build/status_publisher/build/lib/status_publisher
+[1.145s] copying status_publisher/sys_status_pub.py -> /home/ni/chapt3/topic_practice_ws/build/status_publisher/build/lib/status_publisher
+[1.145s] running install
+[1.145s] running install_lib
+[1.146s] creating /home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[1.146s] copying /home/ni/chapt3/topic_practice_ws/build/status_publisher/build/lib/status_publisher/__init__.py -> /home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[1.146s] copying /home/ni/chapt3/topic_practice_ws/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[1.147s] byte-compiling /home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher/__init__.py to __init__.cpython-310.pyc
+[1.147s] byte-compiling /home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc
+[1.148s] running install_data
+[1.148s] creating /home/ni/chapt3/topic_practice_ws/install/status_publisher/share/ament_index
+[1.148s] creating /home/ni/chapt3/topic_practice_ws/install/status_publisher/share/ament_index/resource_index
+[1.148s] creating /home/ni/chapt3/topic_practice_ws/install/status_publisher/share/ament_index/resource_index/packages
+[1.148s] copying resource/status_publisher -> /home/ni/chapt3/topic_practice_ws/install/status_publisher/share/ament_index/resource_index/packages
+[1.149s] copying package.xml -> /home/ni/chapt3/topic_practice_ws/install/status_publisher/share/status_publisher
+[1.149s] running install_egg_info
+[1.150s] Copying ../../build/status_publisher/status_publisher.egg-info to /home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[1.151s] running install_scripts
+[1.181s] Installing sys_status_pub script to /home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/status_publisher
+[1.181s] writing list of installed files to '/home/ni/chapt3/topic_practice_ws/build/status_publisher/install.log'
+[1.232s] Invoked command in '/home/ni/chapt3/topic_practice_ws/src/status_publisher' returned '0': AMENT_PREFIX_PATH=/home/ni/chapt3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ni/chapt3/topic_practice_ws/install/status_interfaces LD_LIBRARY_PATH=/home/ni/chapt3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ni/chapt3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/ni/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /home/ni/chapt3/topic_practice_ws/build/status_publisher/build install --record /home/ni/chapt3/topic_practice_ws/build/status_publisher/install.log --single-version-externally-managed install_data

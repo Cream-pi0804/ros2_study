@@ -1,0 +1,26 @@
+[1.264s] Invoking command in '/home/ni/chapt4/chapt4_ws/src/demo_python_service': PYTHONPATH=/home/ni/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/ni/chapt4/chapt4_ws/build/demo_python_service/build install --record /home/ni/chapt4/chapt4_ws/build/demo_python_service/install.log --single-version-externally-managed install_data
+[1.654s] running egg_info
+[1.655s] writing ../../build/demo_python_service/demo_python_service.egg-info/PKG-INFO
+[1.656s] writing dependency_links to ../../build/demo_python_service/demo_python_service.egg-info/dependency_links.txt
+[1.656s] writing entry points to ../../build/demo_python_service/demo_python_service.egg-info/entry_points.txt
+[1.656s] writing requirements to ../../build/demo_python_service/demo_python_service.egg-info/requires.txt
+[1.657s] writing top-level names to ../../build/demo_python_service/demo_python_service.egg-info/top_level.txt
+[1.660s] reading manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[1.660s] adding license file 'LICENSE'
+[1.661s] writing manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[1.661s] running build
+[1.661s] running build_py
+[1.662s] copying demo_python_service/face_detect_node.py -> /home/ni/chapt4/chapt4_ws/build/demo_python_service/build/lib/demo_python_service
+[1.662s] running install
+[1.663s] running install_lib
+[1.665s] copying /home/ni/chapt4/chapt4_ws/build/demo_python_service/build/lib/demo_python_service/face_detect_node.py -> /home/ni/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service
+[1.666s] byte-compiling /home/ni/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service/face_detect_node.py to face_detect_node.cpython-310.pyc
+[1.667s] running install_data
+[1.668s] running install_egg_info
+[1.671s] removing '/home/ni/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info' (and everything under it)
+[1.672s] Copying ../../build/demo_python_service/demo_python_service.egg-info to /home/ni/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info
+[1.673s] running install_scripts
+[1.714s] Installing face_detect_node script to /home/ni/chapt4/chapt4_ws/install/demo_python_service/lib/demo_python_service
+[1.714s] Installing learn_face_detect script to /home/ni/chapt4/chapt4_ws/install/demo_python_service/lib/demo_python_service
+[1.715s] writing list of installed files to '/home/ni/chapt4/chapt4_ws/build/demo_python_service/install.log'
+[1.793s] Invoked command in '/home/ni/chapt4/chapt4_ws/src/demo_python_service' returned '0': PYTHONPATH=/home/ni/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/ni/chapt4/chapt4_ws/build/demo_python_service/build install --record /home/ni/chapt4/chapt4_ws/build/demo_python_service/install.log --single-version-externally-managed install_data

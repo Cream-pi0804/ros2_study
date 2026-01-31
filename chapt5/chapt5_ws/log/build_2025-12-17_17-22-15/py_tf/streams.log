@@ -1,0 +1,37 @@
+[1.001s] Invoking command in '/home/ni/chapt5/chapt5_ws/src/py_tf': PYTHONPATH=/home/ni/chapt5/chapt5_ws/build/py_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_tf build --build-base /home/ni/chapt5/chapt5_ws/build/py_tf/build install --record /home/ni/chapt5/chapt5_ws/build/py_tf/install.log --single-version-externally-managed install_data
+[1.344s] running egg_info
+[1.346s] creating ../../build/py_tf/py_tf.egg-info
+[1.346s] writing ../../build/py_tf/py_tf.egg-info/PKG-INFO
+[1.346s] writing dependency_links to ../../build/py_tf/py_tf.egg-info/dependency_links.txt
+[1.347s] writing entry points to ../../build/py_tf/py_tf.egg-info/entry_points.txt
+[1.347s] writing requirements to ../../build/py_tf/py_tf.egg-info/requires.txt
+[1.347s] writing top-level names to ../../build/py_tf/py_tf.egg-info/top_level.txt
+[1.347s] writing manifest file '../../build/py_tf/py_tf.egg-info/SOURCES.txt'
+[1.350s] reading manifest file '../../build/py_tf/py_tf.egg-info/SOURCES.txt'
+[1.351s] writing manifest file '../../build/py_tf/py_tf.egg-info/SOURCES.txt'
+[1.351s] running build
+[1.351s] running build_py
+[1.351s] creating /home/ni/chapt5/chapt5_ws/build/py_tf/build
+[1.351s] creating /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib
+[1.352s] creating /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf
+[1.352s] copying py_tf/__init__.py -> /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf
+[1.352s] copying py_tf/static_transform_pubilsher.py -> /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf
+[1.352s] running install
+[1.353s] running install_lib
+[1.354s] creating /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf
+[1.354s] copying /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf/__init__.py -> /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf
+[1.354s] copying /home/ni/chapt5/chapt5_ws/build/py_tf/build/lib/py_tf/static_transform_pubilsher.py -> /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf
+[1.355s] byte-compiling /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf/__init__.py to __init__.cpython-310.pyc
+[1.355s] byte-compiling /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf/static_transform_pubilsher.py to static_transform_pubilsher.cpython-310.pyc
+[1.356s] running install_data
+[1.356s] creating /home/ni/chapt5/chapt5_ws/install/py_tf/share/ament_index
+[1.356s] creating /home/ni/chapt5/chapt5_ws/install/py_tf/share/ament_index/resource_index
+[1.357s] creating /home/ni/chapt5/chapt5_ws/install/py_tf/share/ament_index/resource_index/packages
+[1.357s] copying resource/py_tf -> /home/ni/chapt5/chapt5_ws/install/py_tf/share/ament_index/resource_index/packages
+[1.357s] copying package.xml -> /home/ni/chapt5/chapt5_ws/install/py_tf/share/py_tf
+[1.357s] running install_egg_info
+[1.360s] Copying ../../build/py_tf/py_tf.egg-info to /home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages/py_tf-0.0.0-py3.10.egg-info
+[1.362s] running install_scripts
+[1.394s] Installing static_transform_pubilsher script to /home/ni/chapt5/chapt5_ws/install/py_tf/lib/py_tf
+[1.395s] writing list of installed files to '/home/ni/chapt5/chapt5_ws/build/py_tf/install.log'
+[1.444s] Invoked command in '/home/ni/chapt5/chapt5_ws/src/py_tf' returned '0': PYTHONPATH=/home/ni/chapt5/chapt5_ws/build/py_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/chapt5/chapt5_ws/install/py_tf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_tf build --build-base /home/ni/chapt5/chapt5_ws/build/py_tf/build install --record /home/ni/chapt5/chapt5_ws/build/py_tf/install.log --single-version-externally-managed install_data

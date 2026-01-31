@@ -1,0 +1,75 @@
+[0.017s] Invoking command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.089s] [35m[1mConsolidate compiler generated dependencies of target partol_client[0m
+[0.119s] [ 25%] [32mBuilding CXX object CMakeFiles/partol_client.dir/src/partol_client.cpp.o[0m
+[0.123s] [ 75%] Built target turtle_control
+[3.799s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.800s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[3.800s]                  from [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:1[m[K:
+[3.800s] [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:[m[K In lambda function:
+[3.800s] [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:32:77:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[3.801s]    32 |                                             RCLCPP_INFO(this->get_logger(), [01;35m[K"准备好目标点%d，%d"[m[K,[32m[Krequest->target_x[m[K,request->target_y);
+[3.801s]       |                                                                             [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K [32m[K~~~~~~~~~~~~~~~~~[m[K
+[3.801s]       |                                                                                                           [32m[K|[m[K
+[3.801s]       |                                                                                                           [32m[Kdouble[m[K
+[3.801s] [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:32:91:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[3.801s]    32 |                                             RCLCPP_INFO(this->get_logger(), "准备好目标点[01;36m[K%d[m[K，%d",request->target_x,request->target_y);
+[3.801s]       |                                                                                          [01;36m[K~^[m[K
+[3.801s]       |                                                                                           [01;36m[K|[m[K
+[3.801s]       |                                                                                           [01;36m[Kint[m[K
+[3.801s]       |                                                                                          [32m[K%f[m[K
+[3.801s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[3.801s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[3.801s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.801s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.802s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.802s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.802s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.802s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.802s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.802s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.802s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[3.802s]                  from [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:1[m[K:
+[3.802s] [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:32:77:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[3.803s]    32 |                                             RCLCPP_INFO(this->get_logger(), [01;35m[K"准备好目标点%d，%d"[m[K,request->target_x,[32m[Krequest->target_y[m[K);
+[3.803s]       |                                                                             [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K                   [32m[K~~~~~~~~~~~~~~~~~[m[K
+[3.803s]       |                                                                                                                             [32m[K|[m[K
+[3.803s]       |                                                                                                                             [32m[Kdouble[m[K
+[3.803s] [01m[K/home/ni/chapt4/chapt4_ws/src/demo_cpp_service/src/partol_client.cpp:32:95:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[3.803s]    32 |                                             RCLCPP_INFO(this->get_logger(), "准备好目标点%d，[01;36m[K%d[m[K",request->target_x,request->target_y);
+[3.803s]       |                                                                                              [01;36m[K~^[m[K
+[3.803s]       |                                                                                               [01;36m[K|[m[K
+[3.803s]       |                                                                                               [01;36m[Kint[m[K
+[3.803s]       |                                                                                              [32m[K%f[m[K
+[5.480s] [100%] [32m[1mLinking CXX executable partol_client[0m
+[5.782s] [100%] Built target partol_client
+[5.800s] Invoked command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/ni/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[5.803s] Invoking command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/ni/chapt4/chapt4_ws/build/demo_cpp_service
+[5.813s] -- Install configuration: ""
+[5.814s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control
+[5.815s] -- Installing: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/partol_client
+[5.816s] -- Set runtime path of "/home/ni/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/partol_client" to ""
+[5.816s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service
+[5.816s] -- Installing: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service
+[5.816s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh
+[5.816s] -- Installing: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv
+[5.820s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh
+[5.820s] -- Installing: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv
+[5.820s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash
+[5.820s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh
+[5.821s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh
+[5.821s] -- Installing: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv
+[5.822s] -- Installing: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.dsv
+[5.822s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service
+[5.822s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake
+[5.822s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake
+[5.822s] -- Up-to-date: /home/ni/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.xml
+[5.823s] Invoked command in '/home/ni/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/ni/chapt4/chapt4_ws/install/chapt4_interfaces:/home/ni/chapt4/chapt4_ws/install/demo_cpp_service:/home/ni/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/ni/chapt4/chapt4_ws/build/demo_cpp_service

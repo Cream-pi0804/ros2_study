@@ -1,0 +1,60 @@
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:1[m[K:
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:[m[K In member function ‘[01m[Kvoid person_node::eat(const string&)[m[K’:
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:40:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before string constant
+   17 |         RCLCPP_INFO(this->get_logger() [01;31m[K"我是%s，%d岁，爱吃%s"[m[K， this->name_.c_str(),
+      |                                        [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   17 |         [01;36m[KRCLCPP_INFO[m[K(this->get_logger() "我是%s，%d岁，爱吃%s"， this->name_.c_str(),
+      |         [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   17 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger() "我是%s，%d岁，爱吃%s"， this->name_.c_str(),
+      |         [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:1[m[K:
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:40:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before string constant
+   17 |         RCLCPP_INFO(this->get_logger() [01;31m[K"我是%s，%d岁，爱吃%s"[m[K， this->name_.c_str(),
+      |                                        [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   17 |         [01;36m[KRCLCPP_INFO[m[K(this->get_logger() "我是%s，%d岁，爱吃%s"， this->name_.c_str(),
+      |         [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K}[m[K’ token
+   17 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger() "我是%s，%d岁，爱吃%s"， this->name_.c_str(),
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   17 |         [01;36m[KRCLCPP_INFO[m[K(this->get_logger() "我是%s，%d岁，爱吃%s"， this->name_.c_str(),
+      |         [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K}[m[K’ token
+   17 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger() "我是%s，%d岁，爱吃%s"， this->name_.c_str(),
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   17 |         [01;36m[KRCLCPP_INFO[m[K(this->get_logger() "我是%s，%d岁，爱吃%s"， this->name_.c_str(),
+      |         [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:17:9:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+   17 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger() "我是%s，%d岁，爱吃%s"， this->name_.c_str(),
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/ni/chapt2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:15:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfood_name[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   15 |     void eat([01;35m[Kconst std::string &food_name[m[K)
+      |              [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/person_node.dir/build.make:76：CMakeFiles/person_node.dir/src/person_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/person_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

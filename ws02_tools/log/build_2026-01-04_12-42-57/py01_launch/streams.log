@@ -1,0 +1,22 @@
+[1.455s] Invoking command in '/home/ni/ws02_tools/src/py01_launch': PYTHONPATH=/home/ni/ws02_tools/build/py01_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/ws02_tools/install/py01_launch/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py01_launch build --build-base /home/ni/ws02_tools/build/py01_launch/build install --record /home/ni/ws02_tools/build/py01_launch/install.log --single-version-externally-managed install_data
+[1.962s] running egg_info
+[1.966s] writing ../../build/py01_launch/py01_launch.egg-info/PKG-INFO
+[1.967s] writing dependency_links to ../../build/py01_launch/py01_launch.egg-info/dependency_links.txt
+[1.967s] writing entry points to ../../build/py01_launch/py01_launch.egg-info/entry_points.txt
+[1.976s] writing requirements to ../../build/py01_launch/py01_launch.egg-info/requires.txt
+[1.976s] writing top-level names to ../../build/py01_launch/py01_launch.egg-info/top_level.txt
+[1.977s] reading manifest file '../../build/py01_launch/py01_launch.egg-info/SOURCES.txt'
+[1.978s] writing manifest file '../../build/py01_launch/py01_launch.egg-info/SOURCES.txt'
+[1.978s] running build
+[1.978s] running build_py
+[1.981s] running install
+[1.981s] running install_lib
+[1.981s] running install_data
+[1.981s] copying launch/yaml/yaml01_hello_launch.yaml -> /home/ni/ws02_tools/install/py01_launch/share/py01_launch
+[1.981s] copying launch/xml/xml01_hello_launch.xml -> /home/ni/ws02_tools/install/py01_launch/share/py01_launch
+[1.982s] running install_egg_info
+[1.984s] removing '/home/ni/ws02_tools/install/py01_launch/lib/python3.10/site-packages/py01_launch-0.0.0-py3.10.egg-info' (and everything under it)
+[1.985s] Copying ../../build/py01_launch/py01_launch.egg-info to /home/ni/ws02_tools/install/py01_launch/lib/python3.10/site-packages/py01_launch-0.0.0-py3.10.egg-info
+[1.987s] running install_scripts
+[2.041s] writing list of installed files to '/home/ni/ws02_tools/build/py01_launch/install.log'
+[2.176s] Invoked command in '/home/ni/ws02_tools/src/py01_launch' returned '0': PYTHONPATH=/home/ni/ws02_tools/build/py01_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ni/ws02_tools/install/py01_launch/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py01_launch build --build-base /home/ni/ws02_tools/build/py01_launch/build install --record /home/ni/ws02_tools/build/py01_launch/install.log --single-version-externally-managed install_data
